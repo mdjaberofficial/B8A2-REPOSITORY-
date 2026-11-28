@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & runtime files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logger.txt
+
+# Vercel & editor/OS files
+.vercel
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
