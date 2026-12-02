@@ -4,9 +4,9 @@
   "description": "Event and ticket booking backend API built with Express, TypeScript, and PostgreSQL",
   "main": "dist/server.js",
   "scripts": {
+    "start": "node dist/server.js",
     "dev": "tsx watch ./src/server.ts",
-    "build": "tsup",
-    "start": "node dist/server.js"
+    "build": "tsup"
   },
   "keywords": [],
   "author": "",
